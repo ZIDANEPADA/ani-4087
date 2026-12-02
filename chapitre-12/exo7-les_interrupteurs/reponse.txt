@@ -1,0 +1,5 @@
+Le classement : Le post-traitement est le poste le plus coûteux avec 1140 µs, suivi des ombres avec 410 µs, des textures avec 230 µs et du brouillard avec 30 µs. L'instanciation présente un coût de -1220 µs.
+
+La surprise : L'instanciation a un coût négatif. En la désactivant, le temps GPU passe de 6120 µs à 7340 µs. Cela signifie que l'instanciation permet de gagner du temps et réduit le travail nécessaire pour dessiner les objets.
+
+Ce qui dépend des pixels : Le post-traitement dépend fortement du nombre de pixels à traiter. Si la résolution augmente, davantage de pixels doivent être traités, ce qui peut augmenter son coût.

@@ -1,0 +1,5 @@
+La moyenne : La moyenne est de 10650 microsecondes, donc un rapport qui ne donnerait que cette valeur conclurait que le temps moyen reste inférieur au budget de 11100 microsecondes. Il pourrait ainsi laisser croire que la série respecte le budget, alors que plusieurs images le dépassent.
+
+Réparties ou groupées : Les 6 images hors budget ne sont pas toutes réparties au hasard : cinq sont groupées consécutivement, des images 15 à 19, tandis que la dernière est isolée à l'image 24. La plus longue série est donc de 5 images, à partir de l'image 15.
+
+Une cause possible : Une scène momentanément plus complexe a pu apparaître à partir de l'image 15, avec davantage d'objets ou d'effets à traiter. Cette charge supplémentaire aurait provoqué un groupe de dépassements, puis la charge serait retombée avant une dernière image plus lourde isolée.

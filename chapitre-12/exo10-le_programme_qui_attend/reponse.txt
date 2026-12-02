@@ -1,0 +1,5 @@
+Première mesure : Dans la série vsync_active, les médianes GPU et CPU sont faibles (2100 et 2600 microsecondes), tandis que l'intervalle médian atteint 16666 microsecondes, soit environ 60 images par seconde. Le programme ne semble donc pas travailler pendant tout cet intervalle : il attend probablement la synchronisation verticale, qui plafonne la cadence à celle de l'écran.
+
+Seconde mesure : Dans vsync_coupee, les médianes GPU et CPU restent identiques, à 2100 et 2600 microsecondes, mais l'intervalle médian tombe à 2750 microsecondes, soit environ 363 images par seconde. La cadence augmente fortement lorsque la synchronisation est coupée : cela confirme que la première série était limitée par l'attente et non par un manque de puissance de calcul.
+
+L'optimiseur pressé : En regardant seulement la première série, il aurait pu croire que le GPU ou le processeur devait être optimisé et tenter de réduire leur temps de travail. Pourtant, ces temps sont déjà faibles et le délai dominant vient de l'attente liée à la synchronisation verticale. Optimiser le calcul n'aurait donc pratiquement rien changé à la cadence tant que cette attente restait active.
