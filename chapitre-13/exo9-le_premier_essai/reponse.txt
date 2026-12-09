@@ -1,0 +1,11 @@
+Le moment d'arrêt :
+Le premier signe apparaît à 150 secondes : il s'agit du silence. L'arrêt est donc fixé à 150 secondes, même si l'essai était prévu pour durer 300 secondes. Il reste ainsi 150 secondes qui n'ont pas été effectuées.
+
+La cause probable :
+Avant le premier signe, la personne a passé 50 secondes dans des segments classés « fort » ou « très fort » : 15 secondes d'accélération et 35 secondes de rotation. Le signe apparaît ensuite pendant un segment à risque faible. Cela peut correspondre à un effet retardé de l'effort précédent, mais les seules données ne permettent pas d'affirmer une cause certaine.
+
+Les trois questions :
+1. À quel moment précis as-tu commencé à ressentir une gêne, et pendant quel mouvement ?
+2. As-tu ressenti un inconfort pendant les accélérations ou les rotations, même avant le premier signe visible ?
+3. Après une pause, souhaites-tu reprendre avec une intensité plus faible ou arrêter complètement la séance ?
+La première question est la plus exploitable pour relier le ressenti à la chronologie des mouvements.

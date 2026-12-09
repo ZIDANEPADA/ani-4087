@@ -1,0 +1,8 @@
+Les classements :
+Les trois personnes ne donnent pas le même classement. Awa préfère « continu », tandis que Bello et Chen placent « sauts » en première position. En revanche, les trois personnes classent « melange » en deuxième position : c'est la configuration la plus régulièrement bien placée dans ce petit groupe.
+
+Le compromis :
+« melange » constitue ici le meilleur compromis de régularité puisqu'il arrive deuxième pour chaque personne. Cela ne signifie pas qu'il est le meilleur choix pour tout le monde : il n'est premier pour personne dans cet échantillon. Il faut donc conserver la possibilité de choisir une configuration individuellement.
+
+L'ordre des essais :
+Les moyennes par rang de passage diminuent : environ 8,3 au premier passage, 6,3 au deuxième et 4,0 au troisième. Cette baisse peut signaler une fatigue ou un effet de l'ordre des essais, plutôt qu'une préférence réelle pour les configurations testées en dernier. Pour limiter ce biais, il faudrait varier ou contrebalancer l'ordre de présentation entre les participants, prévoir des pauses et répéter les essais.

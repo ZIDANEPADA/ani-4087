@@ -1,0 +1,8 @@
+Mes libellés :
+Je propose des choix formulés avec des mots courants : « déplacement instantané » ou « déplacement fluide », puis « rotation par petits crans » ou « rotation continue ». Pour le vignettage, j'emploie « aucun », « léger », « modéré » et « fort ». Ces formulations décrivent l'effet ressenti sans imposer de connaître le vocabulaire technique.
+
+Le lecteur :
+Le lecteur comprends les expresion de deplacement et celles indiques par les vignete. Quant - a la rotation, l'expression n'est comprise des la premiere lecture.
+
+Pourquoi avant :
+Les réglages qui changent directement la façon de se déplacer et de tourner sont présentés en premier. Le niveau de vignettage et la vitesse viennent ensuite, car ils servent à affiner le confort. Les paramètres fixes sont indiqués à part pour ne pas laisser croire qu'ils sont modifiables.
